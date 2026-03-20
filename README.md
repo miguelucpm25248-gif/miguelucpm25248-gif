@@ -1,16 +1,13 @@
-## Hi there 👋
+# ¡Hola soy miguel benjamin uc reyes!👋
 
-<!--
-**miguelucpm25248-gif/miguelucpm25248-gif** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 👽 sobre mi 
+- 🏫 Actual mente estoy estudiando en el colegio de Estudios cientificos y Tecnologicós del Estado de campeche del plantel pomuch en la especialidad de programación
+- 📖 Estoy aprendiendo a programar en el lenguaje de python y utilizar la terminal en Linux Mint
 
-Here are some ideas to get you started:
+### 🔨🎒 Herramientas en mi mochila
+- **Sistemas:** Linux mint
+- **control de verciones:** Git y GitHub
+-**Aprendiendo Ahora:** lógica de programacón
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+*"Mi trabajo en una sola linea: deprimente"*
